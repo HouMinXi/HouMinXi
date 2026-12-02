@@ -5,21 +5,21 @@ Linux kernel engineer working on networking, virtualization, and QA infrastructu
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#21856](https://github.com/cheaper-inference/OmniRoute/issues/21856) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-2. ❗ Opened issue [#21855](https://github.com/cheaper-inference/OmniRoute/issues/21855) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-3. 💪 Opened PR [#21854](https://github.com/cheaper-inference/OmniRoute/pull/21854) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-4. 🗣 Commented on [#5282](https://github.com/teemtee/tmt/pull/5282#issuecomment-7284083500) in [teemtee/tmt](https://github.com/teemtee/tmt)
-5. 🎉 Merged PR [#621](https://github.com/HouMinXi/forge/pull/621) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-6. 💪 Opened PR [#621](https://github.com/HouMinXi/forge/pull/621) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-7. 🗣 Commented on [#70](https://github.com/HouMinXi/forge/issues/70#issuecomment-7276640133) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-8. 🔒 Closed issue [#402](https://github.com/HouMinXi/forge/issues/402) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-9. 🔒 Closed issue [#33](https://github.com/HouMinXi/forge/issues/33) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-10. 🎉 Merged PR [#619](https://github.com/HouMinXi/forge/pull/619) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-11. 🎉 Merged PR [#620](https://github.com/HouMinXi/forge/pull/620) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-12. 💪 Opened PR [#620](https://github.com/HouMinXi/forge/pull/620) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-13. 🎉 Merged PR [#618](https://github.com/HouMinXi/forge/pull/618) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-14. 🎉 Merged PR [#3](https://github.com/HouMinXi/ashare-lab/pull/3) in [HouMinXi/ashare-lab](https://github.com/HouMinXi/ashare-lab)
-15. 💪 Opened PR [#3](https://github.com/HouMinXi/ashare-lab/pull/3) in [HouMinXi/ashare-lab](https://github.com/HouMinXi/ashare-lab)
+1. 🔒 Closed issue [#574](https://github.com/HouMinXi/forge/issues/574) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+2. 🎉 Merged PR [#625](https://github.com/HouMinXi/forge/pull/625) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+3. 💪 Opened PR [#625](https://github.com/HouMinXi/forge/pull/625) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+4. 🗣 Commented on [#70](https://github.com/HouMinXi/forge/issues/70#issuecomment-7318380004) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+5. 🎉 Merged PR [#624](https://github.com/HouMinXi/forge/pull/624) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+6. 💪 Opened PR [#624](https://github.com/HouMinXi/forge/pull/624) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+7. 🎉 Merged PR [#623](https://github.com/HouMinXi/forge/pull/623) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+8. 💪 Opened PR [#623](https://github.com/HouMinXi/forge/pull/623) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+9. 🗣 Commented on [#70](https://github.com/HouMinXi/forge/issues/70#issuecomment-7309333424) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+10. 🎉 Merged PR [#622](https://github.com/HouMinXi/forge/pull/622) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+11. 💪 Opened PR [#622](https://github.com/HouMinXi/forge/pull/622) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+12. 💪 Opened PR [#162207](https://github.com/NousResearch/hermes-agent/pull/162207) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+13. ❌ Closed PR [#100529](https://github.com/NousResearch/hermes-agent/pull/100529) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+14. 🗣 Commented on [#100529](https://github.com/NousResearch/hermes-agent/pull/100529#issuecomment-7300204251) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+15. ❌ Closed PR [#90807](https://github.com/NousResearch/hermes-agent/pull/90807) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 <!--END_SECTION:activity-->
 
 ## Stats
