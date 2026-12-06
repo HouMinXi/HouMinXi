@@ -5,21 +5,21 @@ Linux kernel engineer working on networking, virtualization, and QA infrastructu
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#644](https://github.com/HouMinXi/forge/pull/644) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-2. 💪 Opened PR [#644](https://github.com/HouMinXi/forge/pull/644) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-3. 💪 Opened PR [#60](https://github.com/cheaper-inference/OmniCopilot/pull/60) in [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot)
-4. 🎉 Merged PR [#642](https://github.com/HouMinXi/forge/pull/642) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-5. 💪 Opened PR [#642](https://github.com/HouMinXi/forge/pull/642) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-6. 🎉 Merged PR [#10](https://github.com/HouMinXi/easylan-egress/pull/10) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-7. 💪 Opened PR [#10](https://github.com/HouMinXi/easylan-egress/pull/10) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-8. 🎉 Merged PR [#9](https://github.com/HouMinXi/easylan-egress/pull/9) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-9. 💪 Opened PR [#9](https://github.com/HouMinXi/easylan-egress/pull/9) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-10. 🗣 Commented on [#58](https://github.com/cheaper-inference/OmniCopilot/issues/58#issuecomment-7441845233) in [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot)
-11. 🔒 Closed issue [#58](https://github.com/cheaper-inference/OmniCopilot/issues/58) in [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot)
-12. ❌ Closed PR [#59](https://github.com/cheaper-inference/OmniCopilot/pull/59) in [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot)
-13. 🗣 Commented on [#59](https://github.com/cheaper-inference/OmniCopilot/pull/59#issuecomment-7441809455) in [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot)
-14. 🎉 Merged PR [#641](https://github.com/HouMinXi/forge/pull/641) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-15. 🗣 Commented on [#8](https://github.com/HouMinXi/easylan-egress/pull/8#issuecomment-7440330840) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+1. 🎉 Merged PR [#647](https://github.com/HouMinXi/forge/pull/647) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+2. 🗣 Commented on [#165091](https://github.com/NousResearch/hermes-agent/issues/165091#issuecomment-7461882261) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+3. 🎉 Merged PR [#60](https://github.com/cheaper-inference/OmniCopilot/pull/60) in [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot)
+4. 💪 Opened PR [#647](https://github.com/HouMinXi/forge/pull/647) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+5. 🗣 Commented on [#64662](https://github.com/NousResearch/hermes-agent/issues/64662#issuecomment-7461317059) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+6. 🗣 Commented on [#152133](https://github.com/NousResearch/hermes-agent/issues/152133#issuecomment-7461316176) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+7. 🗣 Commented on [#160156](https://github.com/NousResearch/hermes-agent/issues/160156#issuecomment-7461315330) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+8. 🗣 Commented on [#162207](https://github.com/NousResearch/hermes-agent/pull/162207#issuecomment-7461314512) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+9. 🗣 Commented on [#147875](https://github.com/NousResearch/hermes-agent/issues/147875#issuecomment-7461313601) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+10. ❗ Opened issue [#165091](https://github.com/NousResearch/hermes-agent/issues/165091) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+11. ❗ Opened issue [#165090](https://github.com/NousResearch/hermes-agent/issues/165090) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+12. 🗣 Commented on [#145618](https://github.com/NousResearch/hermes-agent/issues/145618#issuecomment-7461243293) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+13. 🗣 Commented on [#145616](https://github.com/NousResearch/hermes-agent/issues/145616#issuecomment-7461242945) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+14. 🗣 Commented on [#145493](https://github.com/NousResearch/hermes-agent/issues/145493#issuecomment-7461242615) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+15. 🗣 Commented on [#145408](https://github.com/NousResearch/hermes-agent/issues/145408#issuecomment-7461242260) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 <!--END_SECTION:activity-->
 
 ## Stats
