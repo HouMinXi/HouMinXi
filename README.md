@@ -5,21 +5,21 @@ Linux kernel engineer working on networking, virtualization, and QA infrastructu
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#707](https://github.com/HouMinXi/forge/pull/707) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-2. 🎉 Merged PR [#706](https://github.com/HouMinXi/forge/pull/706) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-3. 🎉 Merged PR [#705](https://github.com/HouMinXi/forge/pull/705) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-4. 💪 Opened PR [#707](https://github.com/HouMinXi/forge/pull/707) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-5. 💪 Opened PR [#706](https://github.com/HouMinXi/forge/pull/706) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-6. 🗣 Commented on [#22808](https://github.com/cheaper-inference/OmniRoute/pull/22808#issuecomment-7968035374) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-7. 🗣 Commented on [#23790](https://github.com/cheaper-inference/OmniRoute/pull/23790#issuecomment-7961775763) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-8. 💪 Opened PR [#705](https://github.com/HouMinXi/forge/pull/705) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-9. ❗ Opened issue [#1168](https://github.com/cortexkit/magic-context/issues/1168) in [cortexkit/magic-context](https://github.com/cortexkit/magic-context)
-10. ❗ Opened issue [#1167](https://github.com/cortexkit/magic-context/issues/1167) in [cortexkit/magic-context](https://github.com/cortexkit/magic-context)
-11. 🎉 Merged PR [#704](https://github.com/HouMinXi/forge/pull/704) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-12. 🗣 Commented on [#23785](https://github.com/cheaper-inference/OmniRoute/pull/23785#issuecomment-7957860030) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-13. 🎉 Merged PR [#699](https://github.com/HouMinXi/forge/pull/699) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-14. 🎉 Merged PR [#702](https://github.com/HouMinXi/forge/pull/702) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-15. 🎉 Merged PR [#700](https://github.com/HouMinXi/forge/pull/700) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+1. 💪 Opened PR [#23892](https://github.com/cheaper-inference/OmniRoute/pull/23892) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+2. 💪 Opened PR [#1](https://github.com/HouMinXi/opencode-retry-policy/pull/1) in [HouMinXi/opencode-retry-policy](https://github.com/HouMinXi/opencode-retry-policy)
+3. 🎉 Merged PR [#714](https://github.com/HouMinXi/forge/pull/714) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+4. 💪 Opened PR [#717](https://github.com/HouMinXi/forge/pull/717) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+5. 💪 Opened PR [#716](https://github.com/HouMinXi/forge/pull/716) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+6. 💪 Opened PR [#715](https://github.com/HouMinXi/forge/pull/715) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+7. 🎉 Merged PR [#711](https://github.com/HouMinXi/forge/pull/711) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+8. 💪 Opened PR [#714](https://github.com/HouMinXi/forge/pull/714) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+9. 🎉 Merged PR [#712](https://github.com/HouMinXi/forge/pull/712) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+10. 🎉 Merged PR [#713](https://github.com/HouMinXi/forge/pull/713) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+11. ❗ Opened issue [#75595](https://github.com/anomalyco/opencode/issues/75595) in [anomalyco/opencode](https://github.com/anomalyco/opencode)
+12. 💪 Opened PR [#713](https://github.com/HouMinXi/forge/pull/713) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+13. 💪 Opened PR [#712](https://github.com/HouMinXi/forge/pull/712) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+14. 🎉 Merged PR [#710](https://github.com/HouMinXi/forge/pull/710) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+15. ❗ Opened issue [#1179](https://github.com/cortexkit/magic-context/issues/1179) in [cortexkit/magic-context](https://github.com/cortexkit/magic-context)
 <!--END_SECTION:activity-->
 
 ## Stats
