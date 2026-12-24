@@ -5,21 +5,21 @@ Linux kernel engineer working on networking, virtualization, and QA infrastructu
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#719](https://github.com/HouMinXi/forge/pull/719) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-2. 💪 Opened PR [#718](https://github.com/HouMinXi/forge/pull/718) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-3. 🎉 Merged PR [#717](https://github.com/HouMinXi/forge/pull/717) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-4. 🎉 Merged PR [#715](https://github.com/HouMinXi/forge/pull/715) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-5. 🎉 Merged PR [#716](https://github.com/HouMinXi/forge/pull/716) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-6. 💪 Opened PR [#1](https://github.com/HouMinXi/opencode-subagent-gc/pull/1) in [HouMinXi/opencode-subagent-gc](https://github.com/HouMinXi/opencode-subagent-gc)
-7. ❗ Opened issue [#23897](https://github.com/cheaper-inference/OmniRoute/issues/23897) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-8. 💪 Opened PR [#23892](https://github.com/cheaper-inference/OmniRoute/pull/23892) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-9. 💪 Opened PR [#1](https://github.com/HouMinXi/opencode-retry-policy/pull/1) in [HouMinXi/opencode-retry-policy](https://github.com/HouMinXi/opencode-retry-policy)
-10. 🎉 Merged PR [#714](https://github.com/HouMinXi/forge/pull/714) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-11. 💪 Opened PR [#717](https://github.com/HouMinXi/forge/pull/717) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-12. 💪 Opened PR [#716](https://github.com/HouMinXi/forge/pull/716) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-13. 💪 Opened PR [#715](https://github.com/HouMinXi/forge/pull/715) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-14. 🎉 Merged PR [#711](https://github.com/HouMinXi/forge/pull/711) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-15. 💪 Opened PR [#714](https://github.com/HouMinXi/forge/pull/714) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+1. 🎉 Merged PR [#724](https://github.com/HouMinXi/forge/pull/724) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+2. 💪 Opened PR [#724](https://github.com/HouMinXi/forge/pull/724) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+3. 💪 Opened PR [#723](https://github.com/HouMinXi/forge/pull/723) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+4. 🎉 Merged PR [#722](https://github.com/HouMinXi/forge/pull/722) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+5. 🎉 Merged PR [#27](https://github.com/HouMinXi/easylan-egress/pull/27) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+6. 💪 Opened PR [#722](https://github.com/HouMinXi/forge/pull/722) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+7. 🔒 Closed issue [#25](https://github.com/HouMinXi/easylan-egress/issues/25) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+8. 🎉 Merged PR [#26](https://github.com/HouMinXi/easylan-egress/pull/26) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+9. 🎉 Merged PR [#24](https://github.com/HouMinXi/easylan-egress/pull/24) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+10. 🔒 Closed issue [#23](https://github.com/HouMinXi/easylan-egress/issues/23) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+11. 🎉 Merged PR [#721](https://github.com/HouMinXi/forge/pull/721) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+12. 💪 Opened PR [#27](https://github.com/HouMinXi/easylan-egress/pull/27) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+13. 🎉 Merged PR [#720](https://github.com/HouMinXi/forge/pull/720) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+14. 💪 Opened PR [#23992](https://github.com/cheaper-inference/OmniRoute/pull/23992) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+15. 💪 Opened PR [#721](https://github.com/HouMinXi/forge/pull/721) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
 <!--END_SECTION:activity-->
 
 ## Stats
