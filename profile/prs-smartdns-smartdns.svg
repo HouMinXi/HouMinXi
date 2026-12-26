@@ -1,0 +1,57 @@
+<svg
+  width="450" height="100"
+  viewBox="0 0 450 100"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="title-smartdns"
+>
+  <title id="title-smartdns">smartdns PR Card</title>
+  <style>
+    .org-name {
+      font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #006AFF;
+    }
+    .stat {
+      font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #417E87;
+    }
+    .lang {
+      font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #417E87;
+    }
+  </style>
+  <rect
+    x="0.5" y="0.5"
+    rx="4.5"
+    width="449" height="99"
+    fill="#ffffff00"
+    stroke="#e4e2e2"
+    stroke-opacity="1"
+  />
+  <defs>
+        <clipPath id="avatar-clip-smartdns">
+          <rect x="20" y="20" width="60" height="60" rx="8"/>
+        </clipPath>
+      </defs>
+      <rect x="20" y="20" width="60" height="60" rx="8" fill="#fff"/>
+      <image x="20" y="20" width="60" height="60"
+             href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAaQAAAGkCAIAAADxLsZiAAAMk0lEQVR4nOzWMQ2AQBBEUUJOBmqwhA4soQYBK4FQTA/t3vvVKHiZUVWLJHVvzYAd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwe4TdiNDk/d23Fdmn85tz/TsPDvPzrPz7Dy77s8OdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdn+we9ipgwEAAAAEYv7WPcK4SQx2sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYBfH7tiN3TqmASAEgiia83FqsIQOLKEGASuBakNCRwjdm2oUvHzYwQ52sIPdEXZfROR/uzp6XjOztfaXvMpO2Sk7Zafs7soOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72O3YTXbrmAqAEAai4DsfpwZL6MASahAQCVQpUqahmq1WwbwPO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9g1sfsiIr/1Ns/Oa/Zu6x95lZ2yU3bKTtkpu1p2sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sINdxe6yW8c0AAAgEAODf7MvgQkHLITbqqA5siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siM7siO7XdlVkmmyIzuyIzuyIzuyIzuyuyw7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7szM7s3s3u2a3DgYAAAAQiPlb9wjjZjGyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyIzuyi8vushv7dVACAAiDYfRiDNNYyRxWMo1BPK2AoMh4/2kF9uCDHexgBzvYwQ52sIMd7GAHO9jBDnafYFfiuL6+Zpx5NmqL0+zF/NHxH8lYGStjZayMlbEyVsbK2CwZCzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7FJit9mtgxIAABAIgti/7EXwZQcP5rcJhnV2zs7ZOTtn5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds3N2zs7ZOTtn5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds3N2zs7ZOTtn5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds3N2zs7ZOTtn5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds3N2zs7ZOTtn5+ycnbNzds7O2Tm7N2c3Sa6dnbNzds7O2Tk7Z+fsnF3z2cEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHu07snJ2zc3bOztk5O2fn7Jyds3N2zs7ZOTtn5+ycnbNzds6u8ex2AJDyIFubb+CHAAAAAElFTkSuQmCC" clip-path="url(#avatar-clip-smartdns)"/>
+  <text x="95" y="42" class="org-name">smartdns</text>
+  <image x="345" y="23" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjYTliYWNkIiBkPSJNMTI1IDUwYy00LTMyLTI0LTUwLTYyLTUwQzI5IDAgMyAyNCAzIDY0YzAgMzkgMjQgNjQgNjQgNjQgMzIgMCA1NS0xOSA1OC01MEg4N2MtMiAxMS04IDIwLTIwIDIwLTIxIDAtMjQtMTYtMjQtMzMgMC0yMyA4LTM1IDIyLTM1IDEzIDAgMjAgNyAyMiAyMHoiIC8+PC9zdmc+Cg=="/>
+         <text x="365" y="36" class="lang">C</text>
+  <g transform="translate(95, 58)">
+    <g transform="translate(0, 0)">
+      <svg viewBox="0 0 16 16" width="16" height="16" fill="#f1e05a">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/>
+  </svg>
+      <text x="20" y="13" class="stat">11.6k</text>
+    </g>
+    <g transform="translate(80, 0)">
+      <svg viewBox="0 0 16 16" width="16" height="16" fill="#8957e5">
+    <path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+  </svg>
+      <text x="20" y="13" class="stat">1 merged</text>
+    </g>
+  </g>
+</svg>
