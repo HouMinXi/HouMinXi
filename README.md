@@ -5,21 +5,21 @@ Linux kernel engineer working on networking, virtualization, and QA infrastructu
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#23785](https://github.com/cheaper-inference/OmniRoute/pull/23785#issuecomment-8120972286) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-2. 💪 Opened PR [#732](https://github.com/HouMinXi/forge/pull/732) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-3. 🗣 Commented on [#23569](https://github.com/cheaper-inference/OmniRoute/pull/23569#issuecomment-8120204197) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-4. 🎉 Merged PR [#731](https://github.com/HouMinXi/forge/pull/731) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-5. 💪 Opened PR [#731](https://github.com/HouMinXi/forge/pull/731) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-6. 🎉 Merged PR [#727](https://github.com/HouMinXi/forge/pull/727) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-7. 💪 Opened PR [#727](https://github.com/HouMinXi/forge/pull/727) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-8. 🎉 Merged PR [#726](https://github.com/HouMinXi/forge/pull/726) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-9. 💪 Opened PR [#24221](https://github.com/cheaper-inference/OmniRoute/pull/24221) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-10. 💪 Opened PR [#726](https://github.com/HouMinXi/forge/pull/726) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
-11. 💪 Opened PR [#2](https://github.com/okdk7788/opencode-self-improving-skills/pull/2) in [okdk7788/opencode-self-improving-skills](https://github.com/okdk7788/opencode-self-improving-skills)
-12. 💪 Opened PR [#24124](https://github.com/cheaper-inference/OmniRoute/pull/24124) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
-13. 🎉 Merged PR [#1](https://github.com/HouMinXi/opencode-subagent-gc/pull/1) in [HouMinXi/opencode-subagent-gc](https://github.com/HouMinXi/opencode-subagent-gc)
-14. 🎉 Merged PR [#2](https://github.com/HouMinXi/opencode-subagent-gc/pull/2) in [HouMinXi/opencode-subagent-gc](https://github.com/HouMinXi/opencode-subagent-gc)
-15. 💪 Opened PR [#2](https://github.com/HouMinXi/opencode-subagent-gc/pull/2) in [HouMinXi/opencode-subagent-gc](https://github.com/HouMinXi/opencode-subagent-gc)
+1. 💪 Opened PR [#733](https://github.com/HouMinXi/forge/pull/733) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+2. 🎉 Merged PR [#3](https://github.com/HouMinXi/opencode-retry-policy/pull/3) in [HouMinXi/opencode-retry-policy](https://github.com/HouMinXi/opencode-retry-policy)
+3. 💪 Opened PR [#3](https://github.com/HouMinXi/opencode-retry-policy/pull/3) in [HouMinXi/opencode-retry-policy](https://github.com/HouMinXi/opencode-retry-policy)
+4. 🎉 Merged PR [#4](https://github.com/HouMinXi/replay-budget/pull/4) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+5. 🎉 Merged PR [#3](https://github.com/HouMinXi/replay-budget/pull/3) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+6. 💪 Opened PR [#4](https://github.com/HouMinXi/replay-budget/pull/4) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+7. 💪 Opened PR [#3](https://github.com/HouMinXi/replay-budget/pull/3) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+8. 🗣 Commented on [#18591](https://github.com/cheaper-inference/OmniRoute/pull/18591#issuecomment-8123582000) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+9. 🗣 Commented on [#22808](https://github.com/cheaper-inference/OmniRoute/pull/22808#issuecomment-8123443403) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+10. 🗣 Commented on [#23093](https://github.com/cheaper-inference/OmniRoute/pull/23093#issuecomment-8123295196) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+11. 🗣 Commented on [#23167](https://github.com/cheaper-inference/OmniRoute/pull/23167#issuecomment-8123255756) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+12. 🗣 Commented on [#23850](https://github.com/cheaper-inference/OmniRoute/pull/23850#issuecomment-8123164873) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+13. 🎉 Merged PR [#732](https://github.com/HouMinXi/forge/pull/732) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
+14. 🗣 Commented on [#23785](https://github.com/cheaper-inference/OmniRoute/pull/23785#issuecomment-8120972286) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+15. 💪 Opened PR [#732](https://github.com/HouMinXi/forge/pull/732) in [HouMinXi/forge](https://github.com/HouMinXi/forge)
 <!--END_SECTION:activity-->
 
 ## Stats
