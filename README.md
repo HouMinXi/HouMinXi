@@ -5,21 +5,21 @@ Linux kernel engineer working on networking, virtualization, and QA infrastructu
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9](https://github.com/HouMinXi/replay-budget/pull/9) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-2. 💪 Opened PR [#9](https://github.com/HouMinXi/replay-budget/pull/9) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-3. 🎉 Merged PR [#8](https://github.com/HouMinXi/replay-budget/pull/8) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-4. 💪 Opened PR [#8](https://github.com/HouMinXi/replay-budget/pull/8) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-5. 🎉 Merged PR [#30](https://github.com/HouMinXi/easylan-egress/pull/30) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-6. 🎉 Merged PR [#7](https://github.com/HouMinXi/replay-budget/pull/7) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-7. 💪 Opened PR [#7](https://github.com/HouMinXi/replay-budget/pull/7) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-8. 💪 Opened PR [#30](https://github.com/HouMinXi/easylan-egress/pull/30) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-9. ❗ Opened issue [#955](https://github.com/flyhero/antumi/issues/955) in [flyhero/antumi](https://github.com/flyhero/antumi)
-10. 🚀 Published release [v0.1.0](https://github.com/HouMinXi/antumi-relay-quota/releases/tag/v0.1.0) in [HouMinXi/antumi-relay-quota](https://github.com/HouMinXi/antumi-relay-quota)
-11. 🗣 Commented on [#696](https://github.com/flyhero/antumi/issues/696#issuecomment-8189554297) in [flyhero/antumi](https://github.com/flyhero/antumi)
-12. 🎉 Merged PR [#6](https://github.com/HouMinXi/replay-budget/pull/6) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-13. 💪 Opened PR [#6](https://github.com/HouMinXi/replay-budget/pull/6) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
-14. 🎉 Merged PR [#29](https://github.com/HouMinXi/easylan-egress/pull/29) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
-15. 💪 Opened PR [#29](https://github.com/HouMinXi/easylan-egress/pull/29) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+1. 💪 Opened PR [#31](https://github.com/HouMinXi/easylan-egress/pull/31) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+2. 💪 Opened PR [#1235](https://github.com/cortexkit/magic-context/pull/1235) in [cortexkit/magic-context](https://github.com/cortexkit/magic-context)
+3. 💪 Opened PR [#1234](https://github.com/cortexkit/magic-context/pull/1234) in [cortexkit/magic-context](https://github.com/cortexkit/magic-context)
+4. 💪 Opened PR [#12](https://github.com/HouMinXi/OmniRoute/pull/12) in [HouMinXi/OmniRoute](https://github.com/HouMinXi/OmniRoute)
+5. 🗣 Commented on [#23850](https://github.com/cheaper-inference/OmniRoute/pull/23850#issuecomment-8216095065) in [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+6. 🎉 Merged PR [#9](https://github.com/HouMinXi/replay-budget/pull/9) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+7. 💪 Opened PR [#9](https://github.com/HouMinXi/replay-budget/pull/9) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+8. 🎉 Merged PR [#8](https://github.com/HouMinXi/replay-budget/pull/8) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+9. 💪 Opened PR [#8](https://github.com/HouMinXi/replay-budget/pull/8) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+10. 🎉 Merged PR [#30](https://github.com/HouMinXi/easylan-egress/pull/30) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+11. 🎉 Merged PR [#7](https://github.com/HouMinXi/replay-budget/pull/7) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+12. 💪 Opened PR [#7](https://github.com/HouMinXi/replay-budget/pull/7) in [HouMinXi/replay-budget](https://github.com/HouMinXi/replay-budget)
+13. 💪 Opened PR [#30](https://github.com/HouMinXi/easylan-egress/pull/30) in [HouMinXi/easylan-egress](https://github.com/HouMinXi/easylan-egress)
+14. ❗ Opened issue [#955](https://github.com/flyhero/antumi/issues/955) in [flyhero/antumi](https://github.com/flyhero/antumi)
+15. 🚀 Published release [v0.1.0](https://github.com/HouMinXi/antumi-relay-quota/releases/tag/v0.1.0) in [HouMinXi/antumi-relay-quota](https://github.com/HouMinXi/antumi-relay-quota)
 <!--END_SECTION:activity-->
 
 ## Stats
